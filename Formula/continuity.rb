@@ -43,6 +43,6 @@ class Continuity < Formula
 
   test do
     assert_match CLI_VERSION, shell_output("#{bin}/continuity --version")
-    assert_predicate bin/"continuity-mcp", :exist?
+    assert_path_exists bin/"continuity-mcp"
   end
 end
