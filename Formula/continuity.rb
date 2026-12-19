@@ -9,21 +9,21 @@
 #
 # Bump versions: node scripts/update-homebrew-formula.js (repo root)
 class Continuity < Formula
-  CLI_VERSION = "3.10.0"
-  MCP_VERSION = "3.0.123"
+  CLI_VERSION = "3.10.1"
+  MCP_VERSION = "3.0.125"
 
   desc "Synthetic memory CLI and MCP server for AI coding assistants"
   homepage "https://getcontinuity.io"
   url "https://registry.npmjs.org/@continuity/cli/-/cli-#{CLI_VERSION}.tgz"
   version CLI_VERSION
-  sha256 "e814595d94147213777f82bd32d5e52d94cbe376c65fbe6a457e2ff5d68cc01e"
+  sha256 "d084d92c606c8d43a3f7d5cd29724cef1073233951a8aac5795bf540634d5cca"
   license "LicenseRef-Hackerware-Proprietary"
 
   depends_on "node"
 
   resource "continuity-mcp" do
     url "https://registry.npmjs.org/@continuity/mcp/-/mcp-#{MCP_VERSION}.tgz"
-    sha256 "25645d3b05d0d3a28ad646d9c8fb4094ec4ca3ae6084568ffff32a04ac43deff"
+    sha256 "6afb8a31c00de2d4b8345b04dc6ea4018cc23a1390ab3d95b6011773a27a3f28"
   end
 
   def install
